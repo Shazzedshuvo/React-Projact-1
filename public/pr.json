@@ -1,0 +1,191 @@
+[
+  {
+    "id": 1,
+    "title": "Wireless Headphones",
+    "category": "Electronics",
+    "rating": 4.5,
+    "description": "High-quality wireless headphones with noise cancellation and long battery life.",
+    "map": {"latitude": 23.8103, "longitude": 90.4125},
+    "best_selling": true,
+    "image": "https://img.drz.lazcdn.com/static/bd/p/cdd8d44b55d1fc1d3827cdca528ab7b8.png_720x720q80.png"
+  },
+  {
+    "id": 2,
+    "title": "Leather Wallet",
+    "category": "Accessories",
+    "rating": 4.0,
+    "description": "Durable and stylish leather wallet with multiple compartments.",
+    "map": {"latitude": 22.3569, "longitude": 91.7832},
+    "best_selling": false,
+    "image": "https://www.techadvisor.com/wp-content/uploads/2025/10/best-phones-4.jpg?quality=50&strip=all"
+  },
+  {
+    "id": 3,
+    "title": "Organic Green Tea",
+    "category": "Grocery",
+    "rating": 4.8,
+    "description": "Premium quality organic green tea for a healthy lifestyle.",
+    "map": {"latitude": 24.3636, "longitude": 88.6241},
+    "best_selling": true,
+    "image": "https://img.drz.lazcdn.com/static/bd/p/cdd8d44b55d1fc1d3827cdca528ab7b8.png_720x720q80.png"
+  },
+  {
+    "id": 4,
+    "title": "Bluetooth Speaker",
+    "category": "Electronics",
+    "rating": 4.6,
+    "description": "Portable Bluetooth speaker with deep bass and HD sound.",
+    "map": {"latitude": 25.7439, "longitude": 89.2752},
+    "best_selling": true,
+    "image": "https://www.techadvisor.com/wp-content/uploads/2025/10/best-phones-4.jpg?quality=50&strip=all"
+  },
+  {
+    "id": 5,
+    "title": "Smart Watch",
+    "category": "Electronics",
+    "rating": 4.3,
+    "description": "Multifunctional smart watch with fitness tracking and call alerts.",
+    "map": {"latitude": 23.2222, "longitude": 91.1234},
+    "best_selling": false,
+    "image": "https://www.techadvisor.com/wp-content/uploads/2025/10/best-phones-4.jpg?quality=50&strip=all"
+  },
+  {
+    "id": 6,
+    "title": "Running Shoes",
+    "category": "Footwear",
+    "rating": 4.7,
+    "description": "Lightweight and comfortable running shoes for men and women.",
+    "map": {"latitude": 21.4272, "longitude": 92.0058},
+    "best_selling": true,
+    "image": "https://www.techadvisor.com/wp-content/uploads/2025/10/best-phones-4.jpg?quality=50&strip=all"
+  },
+  {
+    "id": 7,
+    "title": "Sunglasses",
+    "category": "Accessories",
+    "rating": 4.1,
+    "description": "UV-protected stylish sunglasses suitable for all seasons.",
+    "map": {"latitude": 24.8949, "longitude": 91.8687},
+    "best_selling": false,
+    "image": "https://img.drz.lazcdn.com/static/bd/p/cdd8d44b55d1fc1d3827cdca528ab7b8.png_720x720q80.png"
+  },
+  {
+    "id": 8,
+    "title": "LED Desk Lamp",
+    "category": "Home Decor",
+    "rating": 4.4,
+    "description": "Adjustable LED desk lamp with touch control and USB charging.",
+    "map": {"latitude": 22.7010, "longitude": 90.3535},
+    "best_selling": true,
+    "image": "https://via.placeholder.com/150?text=Desk+Lamp"
+  },
+  {
+    "id": 9,
+    "title": "Cotton T-Shirt",
+    "category": "Clothing",
+    "rating": 4.2,
+    "description": "100% pure cotton t-shirt with breathable fabric for all-day comfort.",
+    "map": {"latitude": 25.1026, "longitude": 89.5122},
+    "best_selling": false,
+    "image": "https://via.placeholder.com/150?text=T-Shirt"
+  },
+  {
+    "id": 10,
+    "title": "Wooden Chair",
+    "category": "Furniture",
+    "rating": 4.0,
+    "description": "Elegant wooden chair with cushioned seat for home and office use.",
+    "map": {"latitude": 23.5561, "longitude": 90.0043},
+    "best_selling": true,
+    "image": "https://via.placeholder.com/150?text=Chair"
+  },
+  {
+    "id": 11,
+    "title": "Laptop Backpack",
+    "category": "Bags",
+    "rating": 4.5,
+    "description": "Water-resistant backpack with padded laptop compartment and multiple pockets.",
+    "map": {"latitude": 24.9843, "longitude": 91.4250},
+    "best_selling": true,
+    "image": "https://via.placeholder.com/150?text=Backpack"
+  },
+  {
+    "id": 12,
+    "title": "Notebook Set",
+    "category": "Stationery",
+    "rating": 4.3,
+    "description": "Set of 5 ruled notebooks, ideal for school and office use.",
+    "map": {"latitude": 23.9011, "longitude": 89.1202},
+    "best_selling": false,
+    "image": "https://via.placeholder.com/150?text=Notebook"
+  },
+  {
+    "id": 13,
+    "title": "Ceramic Mug",
+    "category": "Kitchen",
+    "rating": 4.6,
+    "description": "Microwave-safe ceramic mug with elegant design and sturdy handle.",
+    "map": {"latitude": 25.0012, "longitude": 88.9993},
+    "best_selling": true,
+    "image": "https://via.placeholder.com/150?text=Mug"
+  },
+  {
+    "id": 14,
+    "title": "Stainless Steel Bottle",
+    "category": "Kitchen",
+    "rating": 4.4,
+    "description": "Insulated stainless steel bottle keeps drinks hot or cold for hours.",
+    "map": {"latitude": 23.4567, "longitude": 91.2345},
+    "best_selling": true,
+    "image": "https://via.placeholder.com/150?text=Bottle"
+  },
+  {
+    "id": 15,
+    "title": "Digital Thermometer",
+    "category": "Health",
+    "rating": 4.2,
+    "description": "Fast and accurate digital thermometer for adults and children.",
+    "map": {"latitude": 24.3021, "longitude": 90.3021},
+    "best_selling": false,
+    "image": "https://via.placeholder.com/150?text=Thermometer"
+  },
+  {
+    "id": 16,
+    "title": "Yoga Mat",
+    "category": "Fitness",
+    "rating": 4.7,
+    "description": "Eco-friendly non-slip yoga mat for home workouts and classes.",
+    "map": {"latitude": 22.2345, "longitude": 91.5678},
+    "best_selling": true,
+    "image": "https://via.placeholder.com/150?text=Yoga+Mat"
+  },
+  {
+    "id": 17,
+    "title": "Electric Kettle",
+    "category": "Appliances",
+    "rating": 4.1,
+    "description": "Quick-boil electric kettle with auto shut-off and dry-boil protection.",
+    "map": {"latitude": 23.1234, "longitude": 89.8765},
+    "best_selling": false,
+    "image": "https://via.placeholder.com/150?text=Kettle"
+  },
+  {
+    "id": 18,
+    "title": "Gaming Mouse",
+    "category": "Electronics",
+    "rating": 4.8,
+    "description": "High-performance gaming mouse with adjustable DPI and RGB lighting.",
+    "map": {"latitude": 24.7890, "longitude": 90.3456},
+    "best_selling": true,
+    "image": "https://via.placeholder.com/150?text=Gaming+Mouse"
+  },
+  {
+    "id": 19,
+    "title": "Bookshelf",
+    "category": "Furniture",
+    "rating": 4.3,
+    "description": "Modern wooden bookshelf with 5 spacious compartments.",
+    "map": {"latitude": 25.4321, "longitude": 89.6789},
+    "best_selling": false,
+    "image": "https://via.placeholder.com/150?text=Gaming+Mouse"}]
+   
